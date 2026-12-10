@@ -1,0 +1,88 @@
+{
+    "root_id": "gp",
+    "people": [
+        {
+            "id": "gp",
+            "name": "Grandpa",
+            "birth_year": 1940,
+            "parent_id": null,
+            "spouse_id": null,
+            "events": []
+        },
+        {
+            "id": "mom",
+            "name": "Mom",
+            "birth_year": 1968,
+            "parent_id": "gp",
+            "spouse_id": "dad",
+            "events": []
+        },
+        {
+            "id": "uncle",
+            "name": "Uncle",
+            "birth_year": 1965,
+            "parent_id": "gp",
+            "spouse_id": null,
+            "events": []
+        },
+        {
+            "id": "you",
+            "name": "You",
+            "birth_year": 1995,
+            "parent_id": "mom",
+            "spouse_id": null,
+            "events": [
+                {
+                    "year": 1995,
+                    "kind": "birth",
+                    "note": "Born in Altoona"
+                },
+                {
+                    "year": 2023,
+                    "kind": "graduation",
+                    "note": "Finished college"
+                }
+            ]
+        },
+        {
+            "id": "sis",
+            "name": "Sis",
+            "birth_year": 1998,
+            "parent_id": "mom",
+            "spouse_id": null,
+            "events": []
+        },
+        {
+            "id": "cuz",
+            "name": "Cuz",
+            "birth_year": 1992,
+            "parent_id": "uncle",
+            "spouse_id": null,
+            "events": []
+        },
+        {
+            "id": "cuz2",
+            "name": "Cuz2",
+            "birth_year": 1996,
+            "parent_id": "uncle",
+            "spouse_id": null,
+            "events": []
+        },
+        {
+            "id": "kid",
+            "name": "Kid",
+            "birth_year": 2022,
+            "parent_id": "cuz2",
+            "spouse_id": null,
+            "events": []
+        },
+        {
+            "id": "dad",
+            "name": "Dad",
+            "birth_year": 1966,
+            "parent_id": null,
+            "spouse_id": "mom",
+            "events": []
+        }
+    ]
+}
